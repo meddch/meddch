@@ -12,7 +12,6 @@
 
 📫 &nbsp;Reach me: [LinkedIn](https://linkedin.com/in/mechane) · [Email](mailto:mohamedechane@gmail.com)
 
-![mechane's 42 stats](https://badge.mediaplus.ma/binary/mechane)
 
 ### 🛠️ Tech Stack
 
